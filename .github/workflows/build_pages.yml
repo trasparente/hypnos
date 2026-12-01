@@ -1,7 +1,7 @@
 name: Request pages build with GitHub CLI
 on:
   schedule:
-    - cron: 0 0 * * *
+    - cron: 0 0,12 * * *
 jobs:
   build_pages:
     runs-on: ubuntu-latest
