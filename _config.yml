@@ -7,7 +7,7 @@ defaults:
   - scope:
       path: ''
     values:
-      class: accent-yellow
+      class: accent-magenta
       layout: default
 
 # COLLECTIONS
